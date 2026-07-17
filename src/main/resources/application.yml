@@ -1,0 +1,20 @@
+server:
+  port: ${PORT:8080}
+
+claude:
+  api-key: ${ANTHROPIC_API_KEY:}
+  model: ${CLAUDE_MODEL:claude-sonnet-5}
+
+voyage:
+  api-key: ${VOYAGE_API_KEY:}
+  model: ${VOYAGE_MODEL:voyage-code-3}
+
+rag:
+  index-file: ${RAG_INDEX_FILE:data/vector-index.json}
+  default-top-k: ${RAG_TOP_K:5}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
